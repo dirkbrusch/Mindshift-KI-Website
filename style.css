@@ -614,6 +614,9 @@ em{font-style:italic}
   font-size:1.12rem;color:var(--navy);line-height:1.5}
 .buch__meta{margin-top:26px}
 .buch__actions{display:flex;flex-wrap:wrap;align-items:center;gap:22px;margin-top:20px}
+.buch__haendler{margin-top:16px;font-size:.92rem;color:var(--stone-500)}
+.buch__haendler a{color:var(--gold-dark);text-decoration:underline;text-underline-offset:3px}
+.buch__haendler a:hover{color:var(--navy)}
 
 @media (max-width:900px){
   .bogen{grid-template-columns:1fr}
