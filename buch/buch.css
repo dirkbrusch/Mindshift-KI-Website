@@ -128,7 +128,7 @@ body.buchseite-body{background:var(--navy)}
 .buchzitat{margin:40px 0 0;padding:4px 0 4px 26px;border-left:3px solid var(--gold)}
 .buchzitat p{font-family:var(--ff-display);font-style:italic;font-size:clamp(1.25rem,2vw,1.55rem);line-height:1.5;color:var(--navy)}
 .buchzitat cite,.buchautor__zitat cite,.buchende cite{display:block;margin-top:14px;font-style:normal;font-size:.85rem;font-weight:600;letter-spacing:.06em;color:var(--gold-dark)}
-.buchzitat--karte{margin-top:16px;padding:28px 32px;background:#fff;border:1px solid var(--gold-pale);border-left:4px solid var(--gold);border-radius:var(--radius)}
+.buchzitat--karte{margin-top:16px;padding:28px 32px;background:#fff;border:1px solid var(--gold);border-radius:var(--radius)}
 
 .buchweg__schritte{list-style:none;padding:0;margin:0 auto;max-width:1080px;display:grid;grid-template-columns:repeat(4,1fr);counter-reset:schritt}
 .buchweg__schritte li{counter-increment:schritt;padding:30px 26px;position:relative}

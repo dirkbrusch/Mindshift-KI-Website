@@ -62,7 +62,7 @@ em{font-style:italic}
 .h2 em{background:linear-gradient(100deg,var(--gold-mid),var(--gold-dark));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .h2--light em{background-image:linear-gradient(100deg,var(--gold-light),var(--gold))}
 .section__head{max-width:var(--content-max);margin:0 auto 64px;text-align:center}
-.section__sub{margin-top:20px;font-size:1.1rem;color:var(--stone-500)}
+.section__sub{max-width:60ch;margin:20px auto 0;font-size:1.1rem;color:var(--stone-500)}
 .section--dark .section__sub{color:var(--stone-300)}
 
 /* Buttons */
@@ -120,7 +120,7 @@ em{font-style:italic}
   padding:132px 28px 96px;display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
 .hero__content{max-width:640px}
 .hero__eyebrow{
-  font-size:.8rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
+  font-size:1rem;font-weight:600;letter-spacing:.01em;line-height:1.5;max-width:52ch;
   color:var(--gold-light);margin-bottom:26px;
 }
 .hero__title{
@@ -182,7 +182,7 @@ em{font-style:italic}
 .wende__from{color:var(--stone-500);font-size:1rem;margin-bottom:6px}
 .wende__to{font-family:var(--ff-display);font-size:1.4rem;font-weight:600;color:var(--navy)}
 .wende__to u{text-decoration-color:var(--gold);text-underline-offset:4px}
-.wende__lead{font-size:1.18rem;color:var(--stone-700);max-width:64ch;line-height:1.7}
+.wende__lead{font-size:1.18rem;color:var(--stone-700);max-width:56ch;line-height:1.7}
 
 /* ============ KEYNOTES (3 gleichwertige Frames) ============ */
 .kcards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;align-items:stretch}
@@ -517,7 +517,6 @@ em{font-style:italic}
   .hero__frame{max-width:200px}
   .hero__inner{gap:28px}
   .hero__cap{margin-top:14px}
-  .hero__eyebrow{letter-spacing:.08em}
   /* Consent-Banner auf dem Handy kompakt, damit das Angebot sichtbar bleibt */
   .consent__inner{padding:16px 18px;gap:12px}
   .consent__title{font-size:1.05rem;margin-bottom:4px}
@@ -564,7 +563,7 @@ em{font-style:italic}
 /* Die Wende */
 .wende .h2{margin-bottom:26px}
 .wende__lead{margin-bottom:30px}
-.wende__zitat{margin:0 0 40px;padding:28px 32px;background:#fff;border:1px solid var(--gold-pale);border-left:4px solid var(--gold);
+.wende__zitat{margin:0 0 40px;padding:28px 32px;background:#fff;border:1px solid var(--gold);
   border-radius:var(--radius-lg);font-family:var(--ff-display);font-style:italic;font-size:clamp(1.2rem,2vw,1.45rem);line-height:1.5;color:var(--navy);box-shadow:var(--shadow-s)}
 .wende__bruecke{font-family:var(--ff-display);font-size:1.25rem;font-weight:600;color:var(--navy);margin-bottom:22px;text-align:center}
 .wende__grid{margin-bottom:0}
@@ -595,8 +594,7 @@ em{font-style:italic}
 
 /* Einsatzfelder */
 .felder__grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;max-width:980px;margin:0 auto}
-.feld{background:#fff;border:1px solid var(--gold-pale);border-radius:var(--radius-lg);padding:36px 34px;box-shadow:var(--shadow-s);
-  border-top:4px solid var(--gold)}
+.feld{background:#fff;border:1px solid var(--gold-pale);border-radius:var(--radius-lg);padding:36px 34px;box-shadow:var(--shadow-s)}
 .feld h3{font-family:var(--ff-display);font-size:1.35rem;color:var(--navy);line-height:1.3;margin-bottom:12px}
 .feld p{color:var(--stone-700);font-size:1.02rem;line-height:1.65}
 
