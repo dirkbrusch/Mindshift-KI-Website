@@ -429,8 +429,9 @@ em{font-style:italic}
 .form__micro{font-size:.82rem;color:var(--stone-500);margin-top:14px;text-align:center}
 .form__micro a{text-decoration:underline;text-underline-offset:3px}
 .form__status{margin-top:14px;text-align:center;font-weight:600;font-size:.95rem}
-.form__status.ok{color:var(--green-soft,#5A9E6F)}
-.form__status.err{color:var(--red-soft)}
+.form__status:empty{margin:0}
+.form__status.ok{color:#2F6B45}
+.form__status.err{color:#A23F2F}
 
 /* ============ FOOTER ============ */
 .footer{background:var(--navy);color:var(--stone-300);padding:60px 0 40px}
@@ -493,16 +494,19 @@ em{font-style:italic}
   .kcard--feature .kcard__media{flex:none}
   .kcard--feature .kcard__media img{min-height:320px}
   .ueber__grid,.anfrage__grid{grid-template-columns:1fr;gap:44px}
-  .ueber__portrait{max-width:420px;margin:0 auto}
+  .ueber__portrait{width:100%;max-width:420px;margin:0 auto}
 }
 @media (max-width:768px){
   :root{--section-pad:80px}
+  html{scroll-padding-top:28px} /* Anker-Ziele: Kicker nicht unter der festen Navigation */
   .nav__links{
     position:fixed;inset:0 0 0 auto;width:min(78vw,320px);flex-direction:column;
     align-items:flex-start;justify-content:center;gap:26px;padding:40px;
-    background:var(--navy);transform:translateX(100%);transition:transform .4s var(--ease);
+    background:var(--navy);transform:translateX(100%);transition:transform .4s var(--ease),visibility 0s linear .4s;
   }
-  .nav__links.open{transform:none}
+  /* Geschlossenes Menü ist auch für die Tastatur nicht erreichbar */
+  .nav__links:not(.open){visibility:hidden}
+  .nav__links.open{transform:none;transition-delay:0s}
   .nav__links a{color:#fff!important;font-size:1.1rem}
   .nav__burger{display:flex;z-index:110}
   .nav__burger.x span:nth-child(1){transform:translateY(7px) rotate(45deg)}

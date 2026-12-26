@@ -37,3 +37,7 @@ desktop.ini
 # Ungenutzte Quell-/Arbeitsbilder (nicht auf der Live-Site referenziert)
 bilder/Speaker-Slam.png
 bilder/Website - *.jpg
+
+# Arbeitsdateien von Impeccable (intern, nie ausliefern)
+PRODUCT.md
+.impeccable/

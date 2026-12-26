@@ -29,6 +29,9 @@
   links.querySelectorAll('a').forEach(function (a) {
     a.addEventListener('click', closeMenu);
   });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && links.classList.contains('open')) { closeMenu(); burger.focus(); }
+  });
 
   /* ---- Reveal on scroll ---- */
   var reveals = document.querySelectorAll('.reveal');
@@ -129,6 +132,9 @@
       status.textContent = '';
 
       if (!form.checkValidity()) {
+        // Erstes fehlerhaftes Feld erst mittig ins Bild holen, sonst kann es unter der festen Navigation liegen
+        var firstInvalid = form.querySelector(':invalid');
+        if (firstInvalid) firstInvalid.scrollIntoView({ block: 'center', behavior: 'instant' });
         form.reportValidity();
         return;
       }
@@ -155,6 +161,8 @@
         .finally(function () {
           submitBtn.disabled = false;
           submitBtn.textContent = original;
+          // Rückmeldung immer in den sichtbaren Bereich holen
+          status.scrollIntoView({ block: 'center' });
         });
     });
   }
