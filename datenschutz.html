@@ -11,7 +11,7 @@
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/fonts.css?v=1">
-  <link rel="stylesheet" href="/style.css?v=22">
+  <link rel="stylesheet" href="/style.css?v=23">
   <link rel="stylesheet" href="/legal.css?v=4">
 </head>
 <body class="legal-body">
@@ -220,18 +220,16 @@
 <div id="consent-banner" class="consent" role="dialog" aria-live="polite" aria-label="Cookie-Einstellungen" hidden>
   <div class="consent__inner">
     <div class="consent__body">
-      <h3 class="consent__title">Kurz zu Ihrer Privatsphäre.</h3>
-      <p class="consent__text">Ohne Ihre Zustimmung speichert diese Website nur Ihre Auswahl. <strong>Statistik (Google Analytics)</strong> lade ich erst nach Ihrer Einwilligung – pseudonym, ohne Werbe-Tracking. Details in der <a href="/datenschutz.html">Datenschutzerklärung</a>.</p>
-      <label class="consent__opt"><input type="checkbox" id="consent-analytics"> <span>Statistik (Google Analytics)</span></label>
+      <p class="consent__text">Darf ich mit Cookies von Google Analytics auswerten, wie diese Website genutzt wird? Pseudonym, ohne Werbe-Tracking und jederzeit widerrufbar. Wenn Sie ablehnen, wird in Ihrem Browser nur diese Auswahl gespeichert. Details in der <a href="/datenschutz.html">Datenschutzerklärung</a>.</p>
+      <p class="consent__state" id="consent-state" hidden></p>
     </div>
     <div class="consent__actions">
-      <button type="button" class="btn btn--ghost btn--sm" id="consent-decline">Nur Essenzielles</button>
-      <button type="button" class="btn btn--ghost btn--sm" id="consent-save">Auswahl speichern</button>
-      <button type="button" class="btn btn--gold btn--sm" id="consent-accept-all">Alle akzeptieren</button>
+      <button type="button" class="btn btn--ghost btn--sm" id="consent-decline">Ablehnen</button>
+      <button type="button" class="btn btn--ghost btn--sm" id="consent-accept-all">Statistik zulassen</button>
     </div>
   </div>
 </div>
 
-<script src="/consent.js?v=2" defer></script>
+<script src="/consent.js?v=3" defer></script>
 </body>
 </html>

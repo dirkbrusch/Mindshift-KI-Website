@@ -121,12 +121,18 @@
   var btnSave = document.getElementById('consent-save');
   var btnDecline = document.getElementById('consent-decline');
   var reopenLink = document.getElementById('consent-reopen');
+  var stateNote = document.getElementById('consent-state');
 
   function showBanner(prefill) {
     if (!banner) return;
     if (prefill) {
       if (fontsCheckbox) fontsCheckbox.checked = !!prefill.fonts;
       if (anCheckbox) anCheckbox.checked = !!prefill.analytics;
+    }
+    // Beim erneuten Öffnen die geltende Auswahl nennen
+    if (stateNote) {
+      stateNote.hidden = !prefill;
+      stateNote.textContent = prefill ? 'Ihre aktuelle Auswahl: ' + (prefill.analytics ? 'Statistik zugelassen.' : 'Statistik abgelehnt.') : '';
     }
     banner.hidden = false;
     // nach kleinem Tick Klasse setzen für Transition

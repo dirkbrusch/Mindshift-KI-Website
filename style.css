@@ -464,12 +464,13 @@ em{font-style:italic}
 .consent__inner{display:flex;align-items:center;gap:30px;padding:22px 26px;flex-wrap:wrap}
 .consent__body{flex:1 1 440px;min-width:260px}
 .consent__title{font-family:var(--ff-display);font-size:1.2rem;color:#fff;margin-bottom:8px}
-.consent__text{font-size:.9rem;color:var(--stone-300);line-height:1.55;margin-bottom:12px}
+.consent__text{font-size:.9rem;color:var(--stone-300);line-height:1.55;max-width:75ch}
+.consent__state{font-size:.86rem;color:var(--stone-100);margin-top:6px}
 .consent__text strong{color:var(--stone-100)}
 .consent__text a{color:var(--gold-light);border-bottom:1px solid var(--gold-pale)}
 .consent__opt{display:inline-flex;align-items:center;gap:9px;font-size:.9rem;color:var(--stone-100);cursor:pointer}
 .consent__opt input{width:17px;height:17px;accent-color:var(--gold);cursor:pointer}
-.consent__actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.consent__actions{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 @media (max-width:720px){.consent__actions{width:100%}.consent__actions .btn{flex:1 1 auto}}
 
 /* ============ REVEAL ============ */
@@ -517,17 +518,16 @@ em{font-style:italic}
   .trust__inner{justify-content:center;text-align:center}
   .field-row{grid-template-columns:1fr;gap:0}
   .anfrage__form{padding:28px 22px}
-  .hero__inner{padding-top:112px}
-  .hero__frame{max-width:200px}
-  .hero__inner{gap:28px}
-  .hero__cap{margin-top:14px}
+  /* Kompakter Kopf: Porträt und Name nebeneinander, damit These und Button früher sichtbar sind */
+  .hero__inner{padding-top:102px;gap:24px}
+  .hero__portrait{flex-direction:row;justify-content:center;gap:18px;max-width:340px}
+  .hero__frame{flex:0 0 120px;max-width:120px}
+  .hero__cap{margin-top:0;text-align:left}
   /* Consent-Banner auf dem Handy kompakt, damit das Angebot sichtbar bleibt */
-  .consent__inner{padding:16px 18px;gap:12px}
-  .consent__title{font-size:1.05rem;margin-bottom:4px}
-  .consent__text{font-size:.82rem;line-height:1.45;margin-bottom:8px}
+  .consent__inner{padding:14px 16px;gap:12px}
+  .consent__text{font-size:.82rem;line-height:1.45}
   .consent__actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-  .consent__actions .btn{padding:11px 10px;font-size:.84rem;white-space:normal}
-  #consent-accept-all{grid-column:1 / -1}
+  .consent__actions .btn{min-height:44px;padding:10px;font-size:.84rem;white-space:normal}
   .steckbrief__grid{grid-template-columns:1fr}
   .fact:nth-child(odd){border-right:none}
   .stickycta{display:flex}
