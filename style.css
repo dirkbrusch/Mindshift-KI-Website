@@ -425,6 +425,9 @@ em{font-style:italic}
 }
 .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px var(--gold-glow)}
 .field textarea{resize:vertical}
+.field input[aria-invalid="true"]{border-color:#A23F2F}
+.field__err{margin-top:6px;font-size:.84rem;line-height:1.4;font-weight:600;color:#A23F2F}
+.field__err:empty{margin:0}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .form__micro{font-size:.82rem;color:var(--stone-500);margin-top:14px;text-align:center}
 .form__micro a{text-decoration:underline;text-underline-offset:3px}

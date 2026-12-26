@@ -24,7 +24,7 @@
 <link rel="canonical" href="https://mindshift-ki.de/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="fonts.css?v=1">
-<link rel="stylesheet" href="style.css?v=23">
+<link rel="stylesheet" href="style.css?v=24">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -403,8 +403,8 @@
     </div>
 
     <blockquote class="stimme stimme--solo reveal">
-      <p>Dirk Brusch verbindet, was Speaking oft ausmacht: das Allgemeine mit dem Konkreten. Er erzählt nicht nur seine Story, er performt sie — und der Wechsel zwischen dem erzählenden und dem verkörpernden Dirk ist große Kunst. Natürliche Gestik, die die Botschaft trägt: der Mensch vor die Technik, vor das Business. Botschaft und Klarheit bis zum Schluss.</p>
-      <footer><span class="stimme__ph">Juror</span>Josua Laufer · Internationaler Speaker Slam · Mastershausen, Juli 2026</footer>
+      <p>Der Anfang war sehr kraftvoll. […] Das hat Spannung erzeugt und eine Aufmerksamkeit erzeugt, die ich hier immer noch im Raum spüre. […] Du hast eine große Klarheit, eine klare Positionierung.</p>
+      <footer><span class="stimme__ph">Juror</span>Josua Laufer · Geschäftsleitung „Expertenportal“<br>Internationaler Speaker Slam · Mastershausen, Juli 2026</footer>
     </blockquote>
 
     <div class="buehnen__presse reveal">
@@ -526,17 +526,20 @@
       <div class="field-row">
         <div class="field">
           <label for="vorname">Vorname</label>
-          <input type="text" id="vorname" name="vorname" required autocomplete="given-name">
+          <input type="text" id="vorname" name="vorname" required autocomplete="given-name" aria-describedby="vorname-hinweis" data-leer="Bitte geben Sie Ihren Vornamen ein.">
+          <p class="field__err" id="vorname-hinweis"></p>
         </div>
         <div class="field">
           <label for="nachname">Nachname</label>
-          <input type="text" id="nachname" name="nachname" required autocomplete="family-name">
+          <input type="text" id="nachname" name="nachname" required autocomplete="family-name" aria-describedby="nachname-hinweis" data-leer="Bitte geben Sie Ihren Nachnamen ein.">
+          <p class="field__err" id="nachname-hinweis"></p>
         </div>
       </div>
       <div class="field-row">
         <div class="field">
           <label for="email">E-Mail</label>
-          <input type="email" id="email" name="email" required autocomplete="email">
+          <input type="email" id="email" name="email" required autocomplete="email" aria-describedby="email-hinweis" data-leer="Bitte geben Sie Ihre E-Mail-Adresse ein." data-falsch="Bitte prüfen Sie die E-Mail-Adresse. Beispiel: name@firma.de">
+          <p class="field__err" id="email-hinweis"></p>
         </div>
         <div class="field">
           <label for="telefon">Telefon <span class="field__opt">(optional)</span></label>
@@ -545,7 +548,8 @@
       </div>
       <div class="field">
         <label for="unternehmen">Organisation / Veranstalter</label>
-        <input type="text" id="unternehmen" name="unternehmen" required autocomplete="organization">
+        <input type="text" id="unternehmen" name="unternehmen" required autocomplete="organization" aria-describedby="unternehmen-hinweis" data-leer="Bitte nennen Sie die Organisation oder den Veranstalter.">
+        <p class="field__err" id="unternehmen-hinweis"></p>
       </div>
       <div class="field-row">
         <div class="field">
@@ -622,6 +626,6 @@
 </div>
 
 <script src="consent.js?v=3" defer></script>
-<script src="script.js?v=4"></script>
+<script src="script.js?v=5"></script>
 </body>
 </html>

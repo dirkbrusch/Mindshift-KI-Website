@@ -125,17 +125,34 @@
   var submitBtn = document.getElementById('submitBtn');
   var ENDPOINT = 'https://api.mindshift-ki.de/contact.php';
 
+  // Eigene Hinweise am Feld statt der Browser-Meldung (die duzt und hängt von der Browsersprache ab)
+  function checkField(el) {
+    var msg = el.validity.valid ? '' : (el.validity.valueMissing ? el.getAttribute('data-leer') : el.getAttribute('data-falsch')) || '';
+    document.getElementById(el.id + '-hinweis').textContent = msg;
+    if (el.validity.valid) el.removeAttribute('aria-invalid');
+    else el.setAttribute('aria-invalid', 'true');
+  }
+
   if (form) {
+    var required = form.querySelectorAll('[data-leer]');
+    // Ein angezeigter Hinweis verschwindet, sobald die Angabe stimmt
+    required.forEach(function (el) {
+      el.addEventListener('input', function () { if (el.getAttribute('aria-invalid')) checkField(el); });
+    });
+
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       status.className = 'form__status';
       status.textContent = '';
 
       if (!form.checkValidity()) {
-        // Erstes fehlerhaftes Feld erst mittig ins Bild holen, sonst kann es unter der festen Navigation liegen
+        required.forEach(checkField);
+        // Erstes fehlerhaftes Feld mittig ins Bild holen, sonst kann es unter der festen Navigation liegen
         var firstInvalid = form.querySelector(':invalid');
-        if (firstInvalid) firstInvalid.scrollIntoView({ block: 'center', behavior: 'instant' });
-        form.reportValidity();
+        if (firstInvalid) {
+          firstInvalid.scrollIntoView({ block: 'center', behavior: 'instant' });
+          firstInvalid.focus({ preventScroll: true });
+        }
         return;
       }
       submitBtn.disabled = true;
